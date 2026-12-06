@@ -9,6 +9,8 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-06).
+
 ## [0.1.4] - 2026-12-01
 
 - Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#20).
