@@ -9,6 +9,8 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-13
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-13).
 
 ## [0.1.5] - 2026-12-06
@@ -344,7 +346,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-model-step/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-model-step/compare/v0.1.6...HEAD
 [1.0.0]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.0
 [1.0.13]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.13
 [1.0.17]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.17
@@ -382,3 +384,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [0.1.3]: https://github.com/Plasius-LTD/gpu-model-step/releases/tag/v0.1.3
 [0.1.4]: https://github.com/Plasius-LTD/gpu-model-step/releases/tag/v0.1.4
 [0.1.5]: https://github.com/Plasius-LTD/gpu-model-step/releases/tag/v0.1.5
+[0.1.6]: https://github.com/Plasius-LTD/gpu-model-step/releases/tag/v0.1.6
